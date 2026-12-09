@@ -5,7 +5,9 @@ Reads every ``trades/*.md`` file, collects numbered entries of the form
 ``<ID>. <Trade Title>``, and writes ``TRADE_INDEX.md`` at the repository root
 as a Markdown table of ID, trade title and relative catalog path, sorted by ID.
 
-Usage (works from any working directory):
+Usage (relative commands below are run from the repository root; from any
+other directory, invoke the script by its absolute path, as paths are resolved
+from the script's own location):
 
     python3 scripts/generate_index.py           # write TRADE_INDEX.md
     python3 scripts/generate_index.py --stdout  # print the index instead

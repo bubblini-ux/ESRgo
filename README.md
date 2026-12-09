@@ -19,7 +19,10 @@
 ## Index
 
 [TRADE_INDEX.md](TRADE_INDEX.md) maps every trade ID to its title and catalog
-file. It is generated; regenerate or verify it from any directory with:
+file. It is generated; regenerate or verify it from the repository root with
+the commands below. From any other directory, pass the absolute path to
+`scripts/generate_index.py` instead; the script resolves its paths from its
+own location.
 
 ```sh
 python3 scripts/generate_index.py          # regenerate TRADE_INDEX.md
