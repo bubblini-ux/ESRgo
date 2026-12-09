@@ -1,0 +1,17 @@
+# ESRgo construction trades
+
+108 trade and role entries organized by construction discipline.
+
+- [Site & General Construction](trades/site-general-construction.md)
+- [Carpentry Trades](trades/carpentry-trades.md)
+- [Concrete & Masonry Trades](trades/concrete-masonry-trades.md)
+- [Structural Trades](trades/structural-trades.md)
+- [Electrical Trades](trades/electrical-trades.md)
+- [Mechanical Trades](trades/mechanical-trades.md)
+- [Plumbing Trades](trades/plumbing-trades.md)
+- [Earthwork & Excavation Trades](trades/earthwork-excavation-trades.md)
+- [Road & Civil Construction](trades/road-civil-construction.md)
+- [Roofing Trades](trades/roofing-trades.md)
+- [Building Envelope & Exterior Trades](trades/building-envelope-exterior-trades.md)
+- [Interior Finish Trades](trades/interior-finish-trades.md)
+- [Specialty Trades](trades/specialty-trades.md)
