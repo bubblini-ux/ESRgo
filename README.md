@@ -16,6 +16,19 @@
 - [Interior Finish Trades](trades/interior-finish-trades.md)
 - [Specialty Trades](trades/specialty-trades.md)
 
+## Index
+
+[TRADE_INDEX.md](TRADE_INDEX.md) maps every trade ID to its title and catalog
+file. It is generated; regenerate or verify it from the repository root with
+the commands below. From any other directory, pass the absolute path to
+`scripts/generate_index.py` instead; the script resolves its paths from its
+own location.
+
+```sh
+python3 scripts/generate_index.py          # regenerate TRADE_INDEX.md
+python3 scripts/generate_index.py --check  # verify IDs and freshness
+```
+
 ## Validating trade IDs
 
 Each numbered entry in `trades/` (e.g. `12. Framing Carpenter`) is a stable
