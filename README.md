@@ -15,3 +15,13 @@
 - [Building Envelope & Exterior Trades](trades/building-envelope-exterior-trades.md)
 - [Interior Finish Trades](trades/interior-finish-trades.md)
 - [Specialty Trades](trades/specialty-trades.md)
+
+## Index
+
+[TRADE_INDEX.md](TRADE_INDEX.md) maps every trade ID to its title and catalog
+file. It is generated; regenerate or verify it from any directory with:
+
+```sh
+python3 scripts/generate_index.py          # regenerate TRADE_INDEX.md
+python3 scripts/generate_index.py --check  # verify IDs and freshness
+```
