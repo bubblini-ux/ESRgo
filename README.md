@@ -15,3 +15,23 @@
 - [Building Envelope & Exterior Trades](trades/building-envelope-exterior-trades.md)
 - [Interior Finish Trades](trades/interior-finish-trades.md)
 - [Specialty Trades](trades/specialty-trades.md)
+
+## Validating trade IDs
+
+Each numbered entry in `trades/` (e.g. `12. Framing Carpenter`) is a stable
+trade ID. IDs 1–108 must each appear exactly once across all files. Check this
+with (Python 3 standard library only; works from any directory):
+
+```sh
+python3 scripts/check_trade_ids.py
+```
+
+It prints `OK` and exits 0 when the catalog is valid. Otherwise it exits 1 and
+lists every gap (missing ID), duplicate ID (with `file:line` locations), and
+out-of-range ID. Use `--expected-count N` after adding or removing entries.
+
+The checker's own tests:
+
+```sh
+python3 -m unittest discover -s tests
+```
